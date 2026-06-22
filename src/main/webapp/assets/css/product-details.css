@@ -1,0 +1,134 @@
+/* ================= CONTAINER ================= */
+.details-container {
+    padding: 40px 60px;
+    background: #f5f6fa;
+    min-height: 80vh;
+}
+
+/* ================= CARD ================= */
+.details-card {
+    display: flex;
+    gap: 50px;
+    align-items: center;
+
+    background: #ffffff;
+    padding: 30px;
+    border-radius: 20px;
+
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+}
+
+/* ================= IMAGE SECTION ================= */
+.details-image {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+}
+
+.details-image img {
+    width: 100%;
+    max-width: 350px;
+    border-radius: 15px;
+    object-fit: cover;
+}
+
+/* ================= INFO SECTION ================= */
+.details-info {
+    flex: 1;
+}
+
+/* PRODUCT TITLE */
+.details-info h2 {
+    font-size: 30px;
+    margin-bottom: 10px;
+    color: #333;
+}
+
+/* BRAND */
+.brand {
+    color: #777;
+    font-size: 14px;
+    margin-bottom: 10px;
+}
+
+/* PRICE */
+.price {
+    font-size: 26px;
+    font-weight: bold;
+    color: #6C63FF;
+    margin-bottom: 15px;
+}
+
+/* DESCRIPTION */
+.desc {
+    font-size: 15px;
+    color: #555;
+    line-height: 1.6;
+    margin-bottom: 25px;
+}
+
+/* ================= ACTION BUTTONS ================= */
+.details-actions {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+/* ADD TO CART BUTTON */
+.add-btn {
+    padding: 12px 28px;
+    border: none;
+    border-radius: 12px;
+
+    background: linear-gradient(135deg, #6C63FF, #8B85FF);
+    color: white;
+
+    font-size: 15px;
+    font-weight: bold;
+
+    cursor: pointer;
+    transition: all 0.2s ease-in-out;
+}
+
+.add-btn:hover {
+    background: linear-gradient(135deg, #5a52e0, #7a73ff);
+    transform: translateY(-2px);
+}
+
+.add-btn:active {
+    transform: scale(0.97);
+}
+
+/* BACK BUTTON */
+.back-btn {
+    text-decoration: none;
+    color: #555;
+    font-weight: 500;
+    transition: color 0.2s ease;
+}
+
+.back-btn:hover {
+    color: #6C63FF;
+}
+
+/* ================= RESPONSIVE DESIGN ================= */
+@media (max-width: 768px) {
+
+    .details-card {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .details-image img {
+        max-width: 250px;
+    }
+
+    .details-actions {
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    .add-btn {
+        width: 100%;
+    }
+}

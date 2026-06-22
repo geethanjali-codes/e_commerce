@@ -1,0 +1,136 @@
+/* ================= RESET ================= */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* ================= BODY ================= */
+body {
+    font-family: 'Segoe UI', sans-serif;
+    height: 100vh;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    background: linear-gradient(135deg, #6C63FF, #8B85FF);
+}
+
+/* ================= CONTAINER ================= */
+.auth-container {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* ================= CARD ================= */
+.auth-card {
+    background: #ffffff;
+    padding: 35px 30px;
+    border-radius: 18px;
+    width: 340px;
+
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+
+    box-shadow: 0 15px 40px rgba(0,0,0,0.15);
+
+    animation: fadeIn 0.4s ease-in-out;
+}
+
+/* ================= TITLE ================= */
+.auth-card h2 {
+    text-align: center;
+    margin-bottom: 10px;
+    color: #333;
+}
+
+/* ================= INPUT ================= */
+.auth-card input {
+    padding: 12px;
+    border-radius: 10px;
+    border: 1px solid #ddd;
+
+    font-size: 14px;
+    outline: none;
+
+    transition: all 0.2s ease;
+}
+
+.auth-card input:focus {
+    border-color: #6C63FF;
+    box-shadow: 0 0 5px rgba(108, 99, 255, 0.3);
+}
+
+/* ================= BUTTON ================= */
+.auth-card button {
+    padding: 12px;
+    border: none;
+    border-radius: 12px;
+
+    background: linear-gradient(135deg, #6C63FF, #8B85FF);
+    color: white;
+
+    font-size: 15px;
+    font-weight: bold;
+
+    cursor: pointer;
+    transition: all 0.2s ease;
+}
+
+.auth-card button:hover {
+    transform: translateY(-2px);
+    background: linear-gradient(135deg, #5a52e0, #7a73ff);
+}
+
+.auth-card button:active {
+    transform: scale(0.96);
+}
+
+/* ================= TEXT ================= */
+.auth-card p {
+    text-align: center;
+    font-size: 14px;
+    color: #555;
+}
+
+/* ================= LINK ================= */
+.auth-card a {
+    color: #6C63FF;
+    text-decoration: none;
+    font-weight: 500;
+}
+
+.auth-card a:hover {
+    text-decoration: underline;
+}
+
+/* ================= ERROR MESSAGE ================= */
+.error-msg {
+    color: red;
+    text-align: center;
+    font-size: 13px;
+}
+
+/* ================= ANIMATION ================= */
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(15px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* ================= RESPONSIVE ================= */
+@media (max-width: 480px) {
+    .auth-card {
+        width: 90%;
+        padding: 25px;
+    }
+}

@@ -1,0 +1,118 @@
+/* ================= PAGE ================= */
+.success-container {
+    max-width: 950px;
+    margin: 40px auto;
+    padding: 20px;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+/* ================= HEADER ================= */
+.success-container h2 {
+    text-align: center;
+    color: #00c896;
+    margin-bottom: 10px;
+}
+
+.success-container p {
+    text-align: center;
+    color: #666;
+    margin-bottom: 20px;
+}
+
+/* ================= CARD ================= */
+.card {
+    background: #ffffff;
+    padding: 20px 25px;
+    margin-bottom: 20px;
+    border-radius: 12px;
+
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.08);
+    transition: transform 0.2s ease;
+}
+
+.card:hover {
+    transform: translateY(-3px);
+}
+
+/* ================= CARD TITLE ================= */
+.card h3 {
+    margin-bottom: 15px;
+    color: #6C63FF;
+    border-bottom: 2px solid #f1f1f1;
+    padding-bottom: 8px;
+}
+
+/* ================= ORDER DETAILS ================= */
+.card p {
+    margin: 6px 0;
+    font-size: 14px;
+}
+
+/* ================= ITEM LIST ================= */
+.item-row {
+    display: flex;
+    justify-content: space-between;
+    padding: 8px 0;
+    border-bottom: 1px solid #eee;
+}
+
+.item-row:last-child {
+    border-bottom: none;
+}
+
+/* ================= TOTAL ================= */
+.total {
+    font-size: 18px;
+    font-weight: bold;
+    color: #000;
+}
+
+/* ================= BUTTON ================= */
+.home-btn {
+    display: block;
+    margin: 20px auto 0;
+
+    padding: 12px 25px;
+    background: linear-gradient(135deg, #6C63FF, #4b45d4);
+    color: white;
+
+    border: none;
+    border-radius: 8px;
+
+    font-size: 14px;
+    cursor: pointer;
+
+    transition: 0.3s;
+}
+
+.home-btn:hover {
+    background: linear-gradient(135deg, #5548d9, #3e3ac0);
+    transform: scale(1.05);
+}
+
+/* ================= SUCCESS BADGE ================= */
+.success-badge {
+    text-align: center;
+    font-size: 40px;
+    margin-bottom: 10px;
+}
+
+/* ================= DELIVERY DETAILS ================= */
+.card p strong {
+    color: #333;
+}
+
+/* ================= RESPONSIVE ================= */
+@media (max-width: 768px) {
+    .success-container {
+        padding: 15px;
+    }
+
+    .card {
+        padding: 15px;
+    }
+
+    .item-row {
+        font-size: 13px;
+    }
+}
